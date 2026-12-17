@@ -64,6 +64,7 @@ const SecsInp = document.getElementById('Seconds').value * 1;
     time = HoursInp + MinsInp + SecsInp;
     console.log(MinsInp)
     timer(time);
+    AddTimerScreenClose()
 });
 
 const Add = document.getElementById('AddButton');
