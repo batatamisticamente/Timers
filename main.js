@@ -64,7 +64,7 @@ const SecsInp = document.getElementById('Seconds').value * 1;
     time = HoursInp + MinsInp + SecsInp;
     console.log(MinsInp)
     timer(time);
-    AddTimerScreenClose()
+    AddTimerScreenClose();
 });
 
 const Add = document.getElementById('AddButton');
@@ -74,7 +74,7 @@ Add.addEventListener("click", () =>{
 });
 const Close = document.getElementById('CloseAddTimerScreen');
 Close.addEventListener("click", () =>{
-    AddTimerScreenClose()
+    AddTimerScreenClose();
 });
 function AddTimerScreenClose() {
     TimerScreen.style.transform = "scale(0)";
